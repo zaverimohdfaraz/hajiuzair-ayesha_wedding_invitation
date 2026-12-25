@@ -445,7 +445,7 @@ main{opacity:0;transition:opacity .9s}main.show{opacity:1}
   setTimeout(() => intro.classList.add('step2'), 2600);
   $('open').addEventListener('click', () => {
     if (opened) return; opened = true;
-    wanted = true; playSong();
+   // music stays muted until the guest taps the speaker button
     intro.classList.add('pressed');
     setTimeout(() => { reveal.classList.add('on'); intro.classList.add('gone'); requestAnimationFrame(() => requestAnimationFrame(() => reveal.classList.add('show'))); }, 450);
     setTimeout(() => reveal.classList.add('zoom'), 1700);
